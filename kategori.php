@@ -32,6 +32,7 @@ include 'config/koneksi.php';
         </ul>   
     </nav>
 </header>
+<div class="isi-utama">
 
     <main class="pembungkus-konten">
         <form action="beranda.php" method="GET">
@@ -103,7 +104,7 @@ include 'config/koneksi.php';
 
         </div>
     </main>
-
+</div>
     <footer class="footer-modern">
         <div class="footer-content">
             <div class="footer-brand">

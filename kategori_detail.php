@@ -35,6 +35,7 @@ $deskripsi_kategori = [
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="isi-utama">
 
 <div class="pengganti-body">
     <header>
@@ -126,7 +127,7 @@ $deskripsi_kategori = [
             ?>
         </div>
     </main>
-
+</div>
     <footer class="footer-modern">
         <div class="footer-content">
             <div class="footer-brand">

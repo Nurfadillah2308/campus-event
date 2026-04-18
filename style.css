@@ -743,6 +743,7 @@ footer{
     padding: 60px 20px 30px;
     border-top: 1px solid #e7e7e7;
     font-family: 'Poppins', sans-serif;
+    
 }
 
 .footer-content {
@@ -1277,8 +1278,8 @@ body .daftar{
 }
 
 .notif-mini {
-    position: fixed; /* WAJIB supaya melayang */
-    top: -100px;    /* Sembunyi dulu di atas luar layar */
+    position: fixed; 
+    top: -100px;  
     left: 50%;
     transform: translateX(-50%);
     background: #f56565; /* Warna merah warning */
@@ -1299,6 +1300,18 @@ body .daftar{
 
 
 
+/* Kita targetkan pembungkus paling luar dari kontenmu */
+.konten-utama-penyelenggara, .isi-utama {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: calc(100vh - 100px) !important; /* Gunakan angka kecil dulu */
+}
+
+/* KUNCI UTAMA: Dorong footer ke bawah secara otomatis */
+.footer-modern {
+    margin-top: auto !important; 
+    height: auto !important;
+}   
 /*   BAGIAN RESPONSIVE (UNTUK HP & TABLET)*/
 
 /* Tombol Hamburger */

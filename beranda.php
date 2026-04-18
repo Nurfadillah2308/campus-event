@@ -45,6 +45,7 @@ $jumlah_data = mysqli_num_rows($query);
         </ul>
     </nav>
 </header>
+<div class="isi-utama">
 
     <main class="konten-utama-beranda">
 <!-- get supaya kata kunci muncul di URL -->
@@ -115,7 +116,7 @@ $jumlah_data = mysqli_num_rows($query);
     <?php endwhile; ?>
 </div>
     </main>
-
+</div>
     <footer class="footer-modern">
         <div class="footer-content">
             <div class="footer-brand">
